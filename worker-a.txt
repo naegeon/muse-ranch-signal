@@ -1,1 +1,1 @@
-idle:0
+ping:pilot-ping-002:1797388407
